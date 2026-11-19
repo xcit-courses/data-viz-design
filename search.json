@@ -1324,7 +1324,7 @@
     "href": "chapters/chapter3/slides/data_viz_types.html#common-data-types",
     "title": "Data Visualization Design",
     "section": "Common data types:",
-    "text": "Common data types:\n\nNumeric (integer, float; ratio, interval, ordinal)\nCategorical (ordered, unordered)\nText\nGeospatial data\nNetwork data\nDates and time"
+    "text": "Common data types:\n\nNumeric (continuous or discrete; interval, ratio)\nCategorical: ordered (ordinal) or unordered (nominal)\nText\nGeospatial data\nNetwork data\nDates and time"
   },
   {
     "objectID": "chapters/chapter3/slides/data_viz_types.html#chart-choosers",
@@ -1394,7 +1394,7 @@
     "href": "chapters/chapter3/slides/data_viz_types.html#section-11",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Line Plot - R Graph Gallery\n\n\nspagethi graph"
+    "text": "Line Plot - R Graph Gallery\n\n\nspaghetti graph"
   },
   {
     "objectID": "chapters/chapter3/slides/data_viz_types.html#section-13",
@@ -1443,7 +1443,7 @@
     "href": "chapters/chapter3/slides/data_viz_types.html#inspiration-what-to-avoid",
     "title": "Data Visualization Design",
     "section": "Inspiration (what to avoid)",
-    "text": "Inspiration (what to avoid)\n\n\n\nWTF Visualizations - viz.wtf"
+    "text": "Inspiration (what to avoid)\n\nBrowse more at https://viz.wtf\n\nWTF Visualizations - viz.wtf"
   },
   {
     "objectID": "chapters/chapter3/slides/data_viz_types.html#inspiration-what-to-mimic",
@@ -1451,6 +1451,13 @@
     "title": "Data Visualization Design",
     "section": "Inspiration (what to mimic)",
     "text": "Inspiration (what to mimic)\n\n\n\nData Visualization Inspiration"
+  },
+  {
+    "objectID": "chapters/chapter3/slides/data_viz_types.html#one-possible-solution",
+    "href": "chapters/chapter3/slides/data_viz_types.html#one-possible-solution",
+    "title": "Data Visualization Design",
+    "section": "One possible solution",
+    "text": "One possible solution\nCircular lollipop plot of password strength (R Graph Gallery)"
   },
   {
     "objectID": "chapters/chapter3/slides/data_viz_types.html#mapping-multivariate-data-to-graph-attributes",
@@ -1485,7 +1492,7 @@
     "href": "chapters/chapter3/slides/data_viz_types.html#exercise-1",
     "title": "Data Visualization Design",
     "section": "Exercise",
-    "text": "Exercise\n\nReview the 4 images you have selected last time.\n\n\nDo those figures use the appropriate type of data visualization?\nAre there other types that would be equivalent or better?\nJustify your answers\n\n\nPost your work on Moodle as:\n\nPDF file called &lt;your_name&gt;_graph_type.pdf\nOne page per graph (i.e., the image of the graph, the source, and your comments)"
+    "text": "Exercise\n\nReview the 4 images you selected last time.\n\n\nDo those figures use the appropriate type of data visualization?\nAre there other types that would be equivalent or better?\nJustify your answers\n\n\nPost your work on Moodle as:\n\nPDF file called &lt;your_name&gt;_graph_type.pdf\nOne page per graph (i.e., the image of the graph, the source, and your comments)"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section",
