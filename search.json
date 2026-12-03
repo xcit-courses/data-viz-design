@@ -1506,70 +1506,70 @@
     "href": "chapters/chapter5/slides/data_viz_art.html#section-1",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Key Design principles for data visualization\n\n\nGestalt theory (hierarchy, contrast, structure)\n\n\n\n\nTypography\n\n\n\n\nColor"
+    "text": "Key Design principles for data visualization\n\n\nStructure\n\n\n\n\nTypography\n\n\n\n\nColor"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-2",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-2",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "We don’t perceive individual elements,\n\n\n\n\nwe perceive “Gestalts”: the elements interact to form a perception.\n\n\n\n— Wikipedia: Gestalt Psychology"
+    "text": "Convey the structure of the information in your visual display—not just the information itself.\n\nThis will help your readers:\n\nunderstand the data more easily\nknow where to find specific information"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-3",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-3",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "No structure"
+    "text": "differences in meaning ⟺ visual differences\n\n\nsemantic similarity = visual similarity"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-4",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-4",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Proximity"
+    "text": "We don’t perceive individual elements,\n\n\n\n\nwe perceive “Gestalts”: the elements interact to form a perception.\n\n\n\n— Wikipedia: Gestalt Psychology"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-5",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-5",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Similarity"
+    "text": "No structure"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-6",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-6",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Enclosure"
+    "text": "Proximity"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-7",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-7",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Connection"
+    "text": "Similarity"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-8",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-8",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Manager\nJohn Doe\nArchitect\nJane Doe\nComputer scientist\nJohn Smith\nEngineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
+    "text": "Enclosure"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-9",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-9",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Manager John Doe Architect Jane Doe Computer scientist John Smith Engineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
+    "text": "Connection"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-10",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-10",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Manager John Doe Architect Jane Doe Computer scientist John Smith Engineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
+    "text": "Manager\nJohn Doe\nArchitect\nJane Doe\nComputer scientist\nJohn Smith\nEngineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-11",
@@ -1579,123 +1579,263 @@
     "text": "Manager John Doe Architect Jane Doe Computer scientist John Smith Engineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
   },
   {
-    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-17",
-    "href": "chapters/chapter5/slides/data_viz_art.html#section-17",
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-12",
+    "href": "chapters/chapter5/slides/data_viz_art.html#section-12",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Typography is the art and technique of arranging type to make written language legible, readable and appealing when displayed.\n\n\n\n\nThe arrangement of type involves selecting typefaces, point sizes, line lengths, line spacing, letter spacing, and spaces between pairs of letters.\n\n\n\n— Wikipedia: Typography"
+    "text": "Manager John Doe Architect Jane Doe Computer scientist John Smith Engineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
   },
   {
-    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-18",
-    "href": "chapters/chapter5/slides/data_viz_art.html#section-18",
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-13",
+    "href": "chapters/chapter5/slides/data_viz_art.html#section-13",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "I’m sorry.\n\n\nI’m sorry.\n\n\nI’m sorry.\n\n\nI’m sorry.\n\n\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\n\n\nClimate change is real.\n\n\nClimate change is real.\n\n\nClimate change is real.\n\n\nClimate change is real."
+    "text": "Manager John Doe Architect Jane Doe Computer scientist John Smith Engineer\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer\n\n\n\n\nManager\n\n\nJohn Doe\n\n\nArchitect\n\n\nJane Doe\n\n\nComputer scientist\n\n\nJohn Smith\n\n\nEngineer"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#example",
+    "href": "chapters/chapter5/slides/data_viz_art.html#example",
+    "title": "Data Visualization Design",
+    "section": "Example",
+    "text": "Example"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-19",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-19",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Serif\n\n\nLibre Baskerville\n\n\n\n\nSans Serif\n\n\nInter\n\n\n\n\nDisplay\n\n\nMonsieur La Doulaise\n\n\n\n\nMonospace\n\n\nCourier New"
+    "text": "Typography is the art and technique of arranging type to make written language legible, readable and appealing when displayed.\n\n\n\n\nThe arrangement of type involves selecting typefaces, point sizes, line lengths, line spacing, letter spacing, and spaces between pairs of letters.\n\n\n\n— Wikipedia: Typography"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#main-criteria-for-selecting-fonts",
+    "href": "chapters/chapter5/slides/data_viz_art.html#main-criteria-for-selecting-fonts",
+    "title": "Data Visualization Design",
+    "section": "Main criteria for selecting fonts",
+    "text": "Main criteria for selecting fonts\n\nObjective (functional)\nSubjective (vibe, style, personality)\nPractical (availability, license, versatility)"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#objective-criteria",
+    "href": "chapters/chapter5/slides/data_viz_art.html#objective-criteria",
+    "title": "Data Visualization Design",
+    "section": "Objective criteria",
+    "text": "Objective criteria\n\nReadability\nMultilingual support"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#readability",
+    "href": "chapters/chapter5/slides/data_viz_art.html#readability",
+    "title": "Data Visualization Design",
+    "section": "Readability",
+    "text": "Readability\n\n\n\nI l 1   0 O\n\n\nPathway Gothic One\n\n\n\n\nI l 1   0 O\n\n\nAtkinson Hyperlegible\n\n\n\n\nPathway Gothic One · Atkinson Hyperlegible (designed by the Braille Institute for low-vision readers)"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#multilingual-support",
+    "href": "chapters/chapter5/slides/data_viz_art.html#multilingual-support",
+    "title": "Data Visualization Design",
+    "section": "Multilingual support",
+    "text": "Multilingual support\n\n\n\nLëtzebuergKrakówΑθήναКиївHà Nội\n\n\nLato\n\n\n\n\nLëtzebuergKrakówΑθήναКиївHà Nội\n\n\nNoto Sans\n\n\n\n\nLato · Noto Sans · missing characters shown as boxes with Adobe NotDef"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#subjective-criteria",
+    "href": "chapters/chapter5/slides/data_viz_art.html#subjective-criteria",
+    "title": "Data Visualization Design",
+    "section": "Subjective criteria",
+    "text": "Subjective criteria\n\nDoes the font match the tone and context of your project?\nDoes it match your taste or the taste of your audience?"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-20",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-20",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Roboto Thin\n\n\nWeight: 100\n\n\n\n\nRoboto Light\n\n\nWeight: 300\n\n\n\n\nRoboto Regular\n\n\nWeight: 400\n\n\n\n\nRoboto Bold\n\n\nWeight: 700\n\n\n\n\nRoboto Black\n\n\nWeight: 900\n\n\n\n\nRoboto Italic\n\n\nItalic style\n\n\n\n\nRoboto Condensed Light\n\n\nCondensed 300\n\n\n\n\nRoboto Condensed Bold\n\n\nCondensed 700\n\n\n\n\nRoboto Condensed Italic\n\n\nCondensed Italic"
+    "text": "I’m sorry.\n\n\nI’m sorry.\n\n\nI’m sorry.\n\n\nI’m sorry.\n\n\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\nIt’s my 5th birthday!\n\n\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\nThe Royal Society\n\n\n\n\nClimate change is real.\n\n\nClimate change is real.\n\n\nClimate change is real.\n\n\nClimate change is real."
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-21",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-21",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "fonts.google.com"
+    "text": "Serif\n\n\nLibre Baskerville\n\n\n\n\nSans Serif\n\n\nInter\n\n\n\n\nDisplay\n\n\nMonsieur La Doulaise\n\n\n\n\nMonospace\n\n\nRoboto Mono"
   },
   {
-    "objectID": "chapters/chapter5/slides/data_viz_art.html#color-theory",
-    "href": "chapters/chapter5/slides/data_viz_art.html#color-theory",
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#practical-criteria",
+    "href": "chapters/chapter5/slides/data_viz_art.html#practical-criteria",
     "title": "Data Visualization Design",
-    "section": "Color Theory",
-    "text": "Color Theory\n\nColor Space\nColor Theory\nUI Color Palette\nUnderstand Color Symbolism"
+    "section": "Practical criteria",
+    "text": "Practical criteria\n\nSome fonts are not widely available\nLicenses can be confusing\nSome fonts come in many weights"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-22",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-22",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Gender and Color"
+    "text": "Roboto Thin\n\n\nWeight: 100\n\n\n\n\nRoboto Light\n\n\nWeight: 300\n\n\n\n\nRoboto Regular\n\n\nWeight: 400\n\n\n\n\nRoboto Bold\n\n\nWeight: 700\n\n\n\n\nRoboto Black\n\n\nWeight: 900\n\n\n\n\nRoboto Italic\n\n\nWeight: 400, italic\n\n\n\n\nRoboto Condensed Light\n\n\nWeight: 300, condensed\n\n\n\n\nRoboto Condensed Bold\n\n\nWeight: 700, condensed\n\n\n\n\nRoboto Condensed Italic\n\n\nWeight: 400, condensed italic"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-23",
+    "href": "chapters/chapter5/slides/data_viz_art.html#section-23",
+    "title": "Data Visualization Design",
+    "section": "",
+    "text": "Jane Doe\n\n\nArchitect\n\n\n\nRoboto Black + Roboto Thin"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#example-1",
+    "href": "chapters/chapter5/slides/data_viz_art.html#example-1",
+    "title": "Data Visualization Design",
+    "section": "Example",
+    "text": "Example"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-24",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-24",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Create Good Color Palettes"
+    "text": "Left: Lobster, all text the same size and weight · Right: PT Serif, with contrast in size, weight and color"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-25",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-25",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Color Contrast Check"
+    "text": "fonts.google.com"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#main-criteria-for-selecting-colors",
+    "href": "chapters/chapter5/slides/data_viz_art.html#main-criteria-for-selecting-colors",
+    "title": "Data Visualization Design",
+    "section": "Main criteria for selecting colors",
+    "text": "Main criteria for selecting colors\n\nObjective (functional)\nSubjective (mood, associations, personality)\nPractical (existing palettes, software defaults, style guides)"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#objective-criteria-1",
+    "href": "chapters/chapter5/slides/data_viz_art.html#objective-criteria-1",
+    "title": "Data Visualization Design",
+    "section": "Objective criteria",
+    "text": "Objective criteria\n\nColors reflect the data accurately\nColors (and their differences) are perceptible\nColor choices match the data and the designer’s intent (sequential, diverging, categorical)"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#example-of-color-distorting-data",
+    "href": "chapters/chapter5/slides/data_viz_art.html#example-of-color-distorting-data",
+    "title": "Data Visualization Design",
+    "section": "Example of color distorting data",
+    "text": "Example of color distorting data"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-26",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-26",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Viz Palette"
+    "text": "side view\n\n\n\n\n\njet\n\n\n\n\n\ngrayscale\n\n\n\n\n\nbatlow\n\n\n\n\nSame data (a 2D Gaussian) in every view · batlow: Crameri, Shephard & Heron (2020) · Example from Bing Brunton’s video"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#matching-colors-to-data-and-intent",
+    "href": "chapters/chapter5/slides/data_viz_art.html#matching-colors-to-data-and-intent",
+    "title": "Data Visualization Design",
+    "section": "Matching colors to data and intent",
+    "text": "Matching colors to data and intent"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#the-real-challenge-is-the-categorical-case",
+    "href": "chapters/chapter5/slides/data_viz_art.html#the-real-challenge-is-the-categorical-case",
+    "title": "Data Visualization Design",
+    "section": "The real challenge is the categorical case!",
+    "text": "The real challenge is the categorical case!\nPick N colors that:\n\nlook different from each other\nlook good together\nlook equivalent in “importance”\nare robust to impairments in color perception\nare nameable\n\n\nBeyond small N, the task becomes quickly impossible."
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#example-2",
+    "href": "chapters/chapter5/slides/data_viz_art.html#example-2",
+    "title": "Data Visualization Design",
+    "section": "Example",
+    "text": "Example"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-27",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-27",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Urban Institute Style Guide"
+    "text": "Simulation (deuteranopia) with the R package colorspace · Okabe-Ito palette"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#some-background-knowledge",
+    "href": "chapters/chapter5/slides/data_viz_art.html#some-background-knowledge",
+    "title": "Data Visualization Design",
+    "section": "Some background knowledge…",
+    "text": "Some background knowledge…\n\nColor Theory\nColor Blindness\nColor Space\nUI Color Palette"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-28",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-28",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "ColorBrewer 2.0"
+    "text": "Create Good Color Palettes"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#subjective-criteria-1",
+    "href": "chapters/chapter5/slides/data_viz_art.html#subjective-criteria-1",
+    "title": "Data Visualization Design",
+    "section": "Subjective criteria",
+    "text": "Subjective criteria\n\nDo the colors match the tone and context of your project?\nDo they carry the right associations for your audience (culture, symbolism)?"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-29",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-29",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Viz Palette Tool"
+    "text": "Understand Color Symbolism (Interaction Design Foundation)"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-30",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-30",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "R Color Palette Finder"
+    "text": "Gender and Color"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#practical-criteria-1",
+    "href": "chapters/chapter5/slides/data_viz_art.html#practical-criteria-1",
+    "title": "Data Visualization Design",
+    "section": "Practical criteria",
+    "text": "Practical criteria\n\nColors are hard to choose for non-experts; don’t reinvent the wheel\nSoftware defaults should be avoided\nFollow style guides when possible"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#style-guides",
+    "href": "chapters/chapter5/slides/data_viz_art.html#style-guides",
+    "title": "Data Visualization Design",
+    "section": "Style guides",
+    "text": "Style guides"
   },
   {
     "objectID": "chapters/chapter5/slides/data_viz_art.html#section-31",
     "href": "chapters/chapter5/slides/data_viz_art.html#section-31",
     "title": "Data Visualization Design",
     "section": "",
-    "text": "Coolors"
+    "text": "Urban Institute Style Guide"
   },
   {
-    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-32",
-    "href": "chapters/chapter5/slides/data_viz_art.html#section-32",
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#tools",
+    "href": "chapters/chapter5/slides/data_viz_art.html#tools",
     "title": "Data Visualization Design",
-    "section": "",
-    "text": "Huemint"
+    "section": "Tools",
+    "text": "Tools\nFor data visualization\n\nColorBrewer 2.0\nViz Palette\nR Color Palette Finder\n\nFor design in general\n\nCoolors\nHuemint"
   },
   {
-    "objectID": "chapters/chapter5/slides/data_viz_art.html#section-33",
-    "href": "chapters/chapter5/slides/data_viz_art.html#section-33",
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#questions",
+    "href": "chapters/chapter5/slides/data_viz_art.html#questions",
     "title": "Data Visualization Design",
-    "section": "",
-    "text": "differences in meaning ⟺ visual differences\n\n\nsemantic similarity = visual similarity"
+    "section": "Questions?",
+    "text": "Questions?"
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#assignment-12",
+    "href": "chapters/chapter5/slides/data_viz_art.html#assignment-12",
+    "title": "Data Visualization Design",
+    "section": "Assignment 1/2",
+    "text": "Assignment 1/2\n\nReview your 4 images again.\nFor each image, evaluate:\n\nStructure: is the structure of the data reflected in the visual design?\nTypography: are the typefaces appropriate?\nColor: does the visualization make good use of color?\n\n\n\nPost 1 PDF with 1 page per image on Moodle."
+  },
+  {
+    "objectID": "chapters/chapter5/slides/data_viz_art.html#assignment-22-final-project-preparation",
+    "href": "chapters/chapter5/slides/data_viz_art.html#assignment-22-final-project-preparation",
+    "title": "Data Visualization Design",
+    "section": "Assignment 2/2: Final project preparation",
+    "text": "Assignment 2/2: Final project preparation\n\nForm groups of 3 people.\n\n\nAs a group, select one data visualization for your final project.\n\n\nPost your group members and your chosen data visualization on Moodle."
   },
   {
     "objectID": "exercises/draw_scenarios/slides/draw_scenarios_cybersecurity.html#section",

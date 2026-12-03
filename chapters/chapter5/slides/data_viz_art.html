@@ -155,11 +155,25 @@
 <div class="footer" style="color: white !important; text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);">
 <p><a href="https://en.wikipedia.org/wiki/Piet_Mondrian" style="color: white !important; text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);">Piet Mondrian (1921) Tableau 1</a></p>
 </div>
-<p><link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""> <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&amp;family=Monsieur+La+Doulaise&amp;family=Comic+Relief&amp;family=Inter:wght@400&amp;display=swap" rel="stylesheet"></p>
+<p><link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""> <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&amp;family=Monsieur+La+Doulaise&amp;family=Comic+Relief&amp;family=Inter:wght@400&amp;family=Pathway+Gothic+One&amp;family=Atkinson+Hyperlegible&amp;family=Lato&amp;family=Noto+Sans&amp;family=Roboto+Mono&amp;display=swap" rel="stylesheet"></p>
 <style>
+@font-face {
+  font-family: 'Adobe NotDef';
+  src: url('fonts/AND-Regular.otf') format('opentype');
+}
 .img-shadow:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 16px rgba(0,0,0,0.2) !important;
+}
+.reveal .slides section.subsection-divider {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+.reveal .slides section.subsection-divider h2 {
+  text-align: left;
+  font-size: 1.6em;
 }
 </style>
 </section>
@@ -168,7 +182,7 @@
 <p>Key Design principles for data visualization</p>
 <div class="fragment">
 <ul>
-<li>Gestalt theory (hierarchy, contrast, structure)</li>
+<li>Structure</li>
 </ul>
 </div>
 <div class="fragment">
@@ -183,11 +197,37 @@
 </div>
 </section>
 <section>
-<section id="gestalt-theory" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Gestalt Theory</h1>
+<section id="structure" class="title-slide slide level1 center" data-background-color="#849ba5">
+<h1>Structure</h1>
 
 </section>
 <section id="section-2" class="slide level2 center">
+<h2></h2>
+<div class="img-shadow" style="background: white; padding: 60px 80px; border-radius: 12px; max-width: 1200px; margin: 0 auto; font-size: 1.2em; line-height: 1.6; color: #333;">
+<p>Convey the <strong>structure</strong> of the information in your visual display—not just the information itself.</p>
+<div class="fragment" style="margin-top: 40px;">
+<p>This will help your readers:</p>
+<ul>
+<li><p>understand the data more easily</p></li>
+<li><p>know where to find specific information</p></li>
+</ul>
+</div>
+</div>
+</section>
+<section id="section-3" class="slide level2 center">
+<h2></h2>
+<div style="display: flex; align-items: center; justify-content: center; height: 100%;">
+<div class="img-shadow" style="background: white; padding: 100px; border-radius: 12px; font-size: 1.5em; max-width: 90%; text-align: center;">
+<div class="fragment">
+<p>differences in meaning ⟺ visual differences</p>
+</div>
+<div class="fragment" style="margin-top: 50px;">
+<p>semantic similarity = visual similarity</p>
+</div>
+</div>
+</div>
+</section>
+<section id="section-4" class="slide level2 center">
 <h2></h2>
 <div class="img-shadow" style="background: white; padding: 60px 80px; border-radius: 12px; max-width: 1200px; margin: 0 auto;">
 <div class="fragment" style="border-left: 4px solid #849ba5; padding-left: 30px; margin-bottom: 40px;">
@@ -205,42 +245,42 @@ we perceive “Gestalts”: the elements interact to form a perception.
 </div>
 </div>
 </section>
-<section id="section-3" class="slide level2 center">
+<section id="section-5" class="slide level2 center">
 <h2></h2>
 <p><img data-src="images/gestalt_principles_base.png" class="img-shadow" style="display: block; margin: 0 auto; height: auto;" width="500"></p>
 <div class="footer">
 <p>No structure</p>
 </div>
 </section>
-<section id="section-4" class="slide level2 center">
+<section id="section-6" class="slide level2 center">
 <h2></h2>
 <p><img data-src="images/gestalt_principles_proximity.png" class="img-shadow" style="display: block; margin: 0 auto; height: auto;" width="500"></p>
 <div class="footer">
 <p>Proximity</p>
 </div>
 </section>
-<section id="section-5" class="slide level2 center">
+<section id="section-7" class="slide level2 center">
 <h2></h2>
 <p><img data-src="images/gestalt_principles_similarity.png" class="img-shadow" style="display: block; margin: 0 auto; height: auto;" width="500"></p>
 <div class="footer">
 <p>Similarity</p>
 </div>
 </section>
-<section id="section-6" class="slide level2 center">
+<section id="section-8" class="slide level2 center">
 <h2></h2>
 <p><img data-src="images/gestalt_principles_enclosure.png" class="img-shadow" style="display: block; margin: 0 auto; height: auto;" width="500"></p>
 <div class="footer">
 <p>Enclosure</p>
 </div>
 </section>
-<section id="section-7" class="slide level2 center">
+<section id="section-9" class="slide level2 center">
 <h2></h2>
 <p><img data-src="images/gestalt_principles_connectedness.png" class="img-shadow" style="display: block; margin: 0 auto; height: auto;" width="500"></p>
 <div class="footer">
 <p>Connection</p>
 </div>
 </section>
-<section id="section-8" class="slide level2 center">
+<section id="section-10" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;">
 <div class="img-shadow fragment" style="background: #f5f5f5; padding: 30px; border-radius: 8px; font-size: 1.1em;">
@@ -300,7 +340,7 @@ Engineer
 </div>
 </div>
 </section>
-<section id="section-9" class="slide level2 center">
+<section id="section-11" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;">
 <div class="img-shadow fragment" style="background: #f5f5f5; padding: 30px; border-radius: 8px; font-size: 1.1em;">
@@ -354,7 +394,7 @@ Engineer
 </div>
 </div>
 </section>
-<section id="section-10" class="slide level2 center">
+<section id="section-12" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;">
 <div class="img-shadow fragment" style="background: #f5f5f5; padding: 30px; border-radius: 8px; font-size: 1.1em;">
@@ -408,7 +448,7 @@ Engineer
 </div>
 </div>
 </section>
-<section id="section-11" class="slide level2 center">
+<section id="section-13" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;">
 <div class="img-shadow fragment" style="background: #f5f5f5; padding: 30px; border-radius: 8px; font-size: 1.1em;">
@@ -461,37 +501,35 @@ Engineer
 </p>
 </div>
 </div>
-</section></section>
-<section>
-<section id="data-viz-example" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Data Viz example</h1>
-
 </section>
-<section id="section-12" class="slide level2 center">
+<section id="example" class="slide level2 subsection-divider" data-background-color="#c1cdd2">
+<h2>Example</h2>
+</section>
+<section id="section-14" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><img data-src="images/co2_emissions_horizontal_v0.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1000"></p>
 </div>
 </section>
-<section id="section-13" class="slide level2 center">
+<section id="section-15" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><img data-src="images/co2_emissions_horizontal_v1.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1000"></p>
 </div>
 </section>
-<section id="section-14" class="slide level2 center">
+<section id="section-16" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><img data-src="images/co2_emissions_horizontal_v2.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1000"></p>
 </div>
 </section>
-<section id="section-15" class="slide level2 center">
+<section id="section-17" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><img data-src="images/co2_emissions_horizontal_v3.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1000"></p>
 </div>
 </section>
-<section id="section-16" class="slide level2 center">
+<section id="section-18" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><img data-src="images/co2_emissions_horizontal_v4.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1000"></p>
@@ -502,7 +540,7 @@ Engineer
 <h1>Typography</h1>
 
 </section>
-<section id="section-17" class="slide level2 center">
+<section id="section-19" class="slide level2 center">
 <h2></h2>
 <div class="img-shadow" style="background: white; padding: 60px 80px; border-radius: 12px; max-width: 1200px; margin: 0 auto;">
 <div class="fragment" style="border-left: 4px solid #849ba5; padding-left: 30px; margin-bottom: 40px;">
@@ -520,7 +558,77 @@ The arrangement of type involves selecting typefaces, point sizes, line lengths,
 </div>
 </div>
 </section>
-<section id="section-18" class="slide level2 center">
+<section id="main-criteria-for-selecting-fonts" class="slide level2">
+<h2>Main criteria for selecting fonts</h2>
+<ul>
+<li>Objective (functional)</li>
+<li>Subjective (vibe, style, personality)</li>
+<li>Practical (availability, license, versatility)</li>
+</ul>
+</section>
+<section id="objective-criteria" class="slide level2">
+<h2>Objective criteria</h2>
+<ul>
+<li>Readability</li>
+<li>Multilingual support</li>
+</ul>
+</section>
+<section id="readability" class="slide level2">
+<h2>Readability</h2>
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 60px; padding: 40px; max-width: 1500px; margin: 0 auto;">
+<div class="img-shadow" style="background: white; padding: 50px 40px; border-radius: 8px; text-align: center;">
+<p style="font-family: 'Pathway Gothic One', sans-serif; font-size: 2.4em; letter-spacing: 0.15em; white-space: nowrap; margin: 10px 0;">
+I l 1 &nbsp; 0 O
+</p>
+<p style="font-size: 0.8em; color: #666; margin-top: 30px;">
+Pathway Gothic One
+</p>
+</div>
+<div class="img-shadow" style="background: white; padding: 50px 40px; border-radius: 8px; text-align: center;">
+<p style="font-family: 'Atkinson Hyperlegible', sans-serif; font-size: 2.4em; letter-spacing: 0.15em; white-space: nowrap; margin: 10px 0;">
+I l 1 &nbsp; 0 O
+</p>
+<p style="font-size: 0.8em; color: #666; margin-top: 30px;">
+Atkinson Hyperlegible
+</p>
+</div>
+</div>
+<div class="footer">
+<p><a href="https://fonts.google.com/specimen/Pathway+Gothic+One">Pathway Gothic One</a> · <a href="https://fonts.google.com/specimen/Atkinson+Hyperlegible">Atkinson Hyperlegible</a> (designed by the <a href="https://www.brailleinstitute.org/freefont/">Braille Institute</a> for low-vision readers)</p>
+</div>
+</section>
+<section id="multilingual-support" class="slide level2">
+<h2>Multilingual support</h2>
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 60px; padding: 40px; max-width: 1500px; margin: 0 auto;">
+<div class="img-shadow" style="background: white; padding: 50px 40px; border-radius: 8px; text-align: center;">
+<p style="font-family: 'Lato', 'Adobe NotDef'; font-size: 1.5em; line-height: 1.5; margin: 10px 0;">
+Lëtzebuerg<br>Kraków<br>Αθήνα<br>Київ<br>Hà Nội
+</p>
+<p style="font-size: 0.8em; color: #666; margin-top: 30px;">
+Lato
+</p>
+</div>
+<div class="img-shadow" style="background: white; padding: 50px 40px; border-radius: 8px; text-align: center;">
+<p style="font-family: 'Noto Sans', 'Adobe NotDef'; font-size: 1.5em; line-height: 1.5; margin: 10px 0;">
+Lëtzebuerg<br>Kraków<br>Αθήνα<br>Київ<br>Hà Nội
+</p>
+<p style="font-size: 0.8em; color: #666; margin-top: 30px;">
+Noto Sans
+</p>
+</div>
+</div>
+<div class="footer">
+<p><a href="https://fonts.google.com/specimen/Lato">Lato</a> · <a href="https://fonts.google.com/noto/specimen/Noto+Sans">Noto Sans</a> · missing characters shown as boxes with <a href="https://github.com/adobe-fonts/adobe-notdef">Adobe NotDef</a></p>
+</div>
+</section>
+<section id="subjective-criteria" class="slide level2">
+<h2>Subjective criteria</h2>
+<ul>
+<li><p>Does the font match the tone and context of your project?</p></li>
+<li><p>Does it match your taste or the taste of your audience?</p></li>
+</ul>
+</section>
+<section id="section-20" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 20px;">
 <div class="fragment" style="display: contents;">
@@ -581,7 +689,7 @@ The arrangement of type involves selecting typefaces, point sizes, line lengths,
 </div>
 </div>
 </section>
-<section id="section-19" class="slide level2 center">
+<section id="section-21" class="slide level2 center">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; padding: 40px; max-width: 1200px; margin: 0 auto;">
 <div class="img-shadow" style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
@@ -609,16 +717,24 @@ Monsieur La Doulaise
 </p>
 </div>
 <div class="img-shadow" style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
-<p style="font-family: 'Courier New', monospace; font-size: 2em; margin: 20px 0;">
+<p style="font-family: 'Roboto Mono', monospace; font-size: 2em; margin: 20px 0;">
 Monospace
 </p>
 <p style="font-size: 0.9em; color: #666; margin: 10px 0;">
-Courier New
+Roboto Mono
 </p>
 </div>
 </div>
 </section>
-<section id="section-20" class="slide level2">
+<section id="practical-criteria" class="slide level2">
+<h2>Practical criteria</h2>
+<ul>
+<li>Some fonts are not widely available</li>
+<li>Licenses can be confusing</li>
+<li>Some fonts come in many weights</li>
+</ul>
+</section>
+<section id="section-22" class="slide level2">
 <h2></h2>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px; max-width: 1400px; margin: 0 auto;">
 <div class="img-shadow" style="background: white; padding: 40px; border-radius: 8px; text-align: center;">
@@ -666,7 +782,7 @@ Weight: 900
 Roboto Italic
 </p>
 <p style="font-size: 0.8em; color: #666;">
-Italic style
+Weight: 400, italic
 </p>
 </div>
 <div class="img-shadow" style="background: white; padding: 40px; border-radius: 8px; text-align: center;">
@@ -674,7 +790,7 @@ Italic style
 Roboto Condensed Light
 </p>
 <p style="font-size: 0.8em; color: #666;">
-Condensed 300
+Weight: 300, condensed
 </p>
 </div>
 <div class="img-shadow" style="background: white; padding: 40px; border-radius: 8px; text-align: center;">
@@ -682,7 +798,7 @@ Condensed 300
 Roboto Condensed Bold
 </p>
 <p style="font-size: 0.8em; color: #666;">
-Condensed 700
+Weight: 700, condensed
 </p>
 </div>
 <div class="img-shadow" style="background: white; padding: 40px; border-radius: 8px; text-align: center;">
@@ -690,12 +806,39 @@ Condensed 700
 Roboto Condensed Italic
 </p>
 <p style="font-size: 0.8em; color: #666;">
-Condensed Italic
+Weight: 400, condensed italic
 </p>
 </div>
 </div>
 </section>
-<section id="section-21" class="slide level2 center">
+<section id="section-23" class="slide level2 center">
+<h2></h2>
+<div class="img-shadow" style="background: #f5f5f5; padding: 50px 70px; border-radius: 8px; width: fit-content; margin: 0 auto;">
+<p style="font-family: 'Roboto', sans-serif; font-weight: 900; font-size: 2.2em; line-height: 1.1; margin: 0;">
+Jane Doe
+</p>
+<p style="font-family: 'Roboto', sans-serif; font-weight: 100; font-size: 1.2em; line-height: 1.1; margin: 0;">
+Architect
+</p>
+</div>
+<div class="footer">
+<p>Roboto Black + Roboto Thin</p>
+</div>
+</section>
+<section id="example-1" class="slide level2 subsection-divider" data-background-color="#c1cdd2">
+<h2>Example</h2>
+</section>
+<section id="section-24" class="slide level2 center">
+<h2></h2>
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; align-items: center;">
+<p><img data-src="images/typography_chart_bad.png" class="img-shadow" style="width: 100%;"></p>
+<p><img data-src="images/typography_chart_good.png" class="img-shadow" style="width: 100%;"></p>
+</div>
+<div class="footer">
+<p>Left: Lobster, all text the same size and weight · Right: PT Serif, with contrast in size, weight and color</p>
+</div>
+</section>
+<section id="section-25" class="slide level2 center">
 <h2></h2>
 <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
 <p><a href="https://fonts.google.com/"><img data-src="images/google_fonts.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1200"></a></p>
@@ -709,33 +852,100 @@ Condensed Italic
 <h1>Color</h1>
 
 </section>
-<section id="color-theory" class="slide level2">
-<h2>Color Theory</h2>
+<section id="main-criteria-for-selecting-colors" class="slide level2">
+<h2>Main criteria for selecting colors</h2>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Color_space">Color Space</a></li>
-<li><a href="https://www.interaction-design.org/literature/topics/color-theory">Color Theory</a></li>
-<li><a href="https://www.interaction-design.org/literature/article/ui-color-palette">UI Color Palette</a></li>
-<li><a href="https://www.interaction-design.org/literature/article/understand-color-symbolism">Understand Color Symbolism</a></li>
+<li>Objective (functional)</li>
+<li>Subjective (mood, associations, personality)</li>
+<li>Practical (existing palettes, software defaults, style guides)</li>
 </ul>
 </section>
-<section id="section-22" class="slide level2 center">
-<h2></h2>
-<iframe src="https://www.datawrapper.de/blog/gendercolor" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://www.datawrapper.de/blog/gendercolor">Gender and Color</a></p>
-</div>
-</section></section>
-<section>
-<section id="color-palettes-for-data-visualization" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Color palettes<br>for data visualization</h1>
-
+<section id="objective-criteria-1" class="slide level2">
+<h2>Objective criteria</h2>
+<ul>
+<li>Colors reflect the data accurately</li>
+<li>Colors (and their differences) are perceptible</li>
+<li>Color choices match the data and the designer’s intent (sequential, diverging, categorical)</li>
+</ul>
 </section>
-<section id="section-23" class="slide level2 center">
+<section id="example-of-color-distorting-data" class="slide level2 subsection-divider" data-background-color="#c1cdd2">
+<h2>Example of color distorting data</h2>
+</section>
+<section id="section-26" class="slide level2">
 <h2></h2>
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px 40px; max-width: 1000px; margin: 0 auto;">
+<div style="grid-column: 2; text-align: center;">
+<img data-src="images/colormap_blob_side.png" style="width: 100%; margin: 0;">
+<p style="font-size: 0.7em; color: #666; margin: 8px 0 0 0;">
+side view
+</p>
+</div>
+<div class="fragment" style="grid-row: 2; text-align: center;">
+<img data-src="images/colormap_blob_jet.png" class="img-shadow" style="width: 100%; margin: 0;">
+<p style="font-size: 0.7em; color: #666; margin: 8px 0 0 0;">
+jet
+</p>
+</div>
+<div class="fragment" style="grid-row: 2; text-align: center;">
+<img data-src="images/colormap_blob_grey.png" class="img-shadow" style="width: 100%; margin: 0;">
+<p style="font-size: 0.7em; color: #666; margin: 8px 0 0 0;">
+grayscale
+</p>
+</div>
+<div class="fragment" style="grid-row: 2; text-align: center;">
+<img data-src="images/colormap_blob_batlow.png" class="img-shadow" style="width: 100%; margin: 0;">
+<p style="font-size: 0.7em; color: #666; margin: 8px 0 0 0;">
+batlow
+</p>
+</div>
+</div>
+<div class="footer">
+<p>Same data (a 2D Gaussian) in every view · batlow: <a href="https://www.nature.com/articles/s41467-020-19160-7">Crameri, Shephard &amp; Heron (2020)</a> · Example from <a href="https://www.youtube.com/watch?v=mK-fDqJxEu8">Bing Brunton’s video</a></p>
+</div>
+</section>
+<section id="matching-colors-to-data-and-intent" class="slide level2">
+<h2>Matching colors to data and intent</h2>
 
 <img data-src="images/palette_types.png" class="img-shadow r-stretch" style="display: block; margin: 0 auto;" width="700"></section>
-<section id="section-24" class="slide level2 center">
+<section id="the-real-challenge-is-the-categorical-case" class="slide level2">
+<h2>The real challenge is the categorical case!</h2>
+<p>Pick N colors that:</p>
+<ul>
+<li class="fragment">look different from each other</li>
+<li class="fragment">look good together</li>
+<li class="fragment">look equivalent in “importance”</li>
+<li class="fragment">are robust to impairments in color perception</li>
+<li class="fragment">are nameable</li>
+</ul>
+<div class="fragment">
+<p>Beyond small N, the task becomes quickly impossible.</p>
+</div>
+</section>
+<section id="example-2" class="slide level2 subsection-divider" data-background-color="#c1cdd2">
+<h2>Example</h2>
+</section>
+<section id="section-27" class="slide level2">
+<h2></h2>
+<div style="max-width: 1100px; margin: 0 auto;">
+<p><img data-src="images/cvd_redgreen.png" class="img-shadow" style="width: 100%; margin: 0 0 20px 0;"></p>
+<div class="fragment">
+<p><img data-src="images/cvd_okabeito.png" class="img-shadow" style="width: 100%; margin: 0;"></p>
+</div>
+</div>
+<div class="footer">
+<p>Simulation (deuteranopia) with the R package <a href="https://colorspace.r-forge.r-project.org/">colorspace</a> · <a href="https://jfly.uni-koeln.de/color/">Okabe-Ito palette</a></p>
+</div>
+</section>
+<section id="some-background-knowledge" class="slide level2">
+<h2>Some background knowledge…</h2>
+<ul>
+<li><a href="https://www.interaction-design.org/literature/topics/color-theory">Color Theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Color_blindness">Color Blindness</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Color_space">Color Space</a></li>
+<li><a href="https://www.interaction-design.org/literature/article/ui-color-palette">UI Color Palette</a></li>
+</ul>
+</section>
+<section id="section-28" class="slide level2 center">
 <h2></h2>
 <iframe src="https://www.datawrapper.de/blog/create-good-color-palettes" width="100%" height="700px" style="border: 2px solid #ccc;">
 </iframe>
@@ -743,97 +953,96 @@ Condensed Italic
 <p><a href="https://www.datawrapper.de/blog/create-good-color-palettes">Create Good Color Palettes</a></p>
 </div>
 </section>
-<section id="section-25" class="slide level2 center">
+<section id="subjective-criteria-1" class="slide level2">
+<h2>Subjective criteria</h2>
+<ul>
+<li><p>Do the colors match the tone and context of your project?</p></li>
+<li><p>Do they carry the right associations for your audience (culture, symbolism)?</p></li>
+</ul>
+</section>
+<section id="section-29" class="slide level2">
 <h2></h2>
-<iframe src="https://www.datawrapper.de/blog/color-contrast-check-data-vis-wcag-apca" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
+<div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+<p><a href="https://www.interaction-design.org/literature/article/understand-color-symbolism"><img data-src="images/color_symbolism.png" class="img-shadow" style="display: block; margin: 0 auto;" width="1100"></a></p>
+</div>
 <div class="footer">
-<p><a href="https://www.datawrapper.de/blog/color-contrast-check-data-vis-wcag-apca">Color Contrast Check</a></p>
+<p><a href="https://www.interaction-design.org/literature/article/understand-color-symbolism">Understand Color Symbolism</a> (Interaction Design Foundation)</p>
 </div>
 </section>
-<section id="section-26" class="slide level2 center">
+<section id="section-30" class="slide level2 center">
 <h2></h2>
-<iframe src="https://projects.susielu.com/viz-palette?colors=[%22#ffd700%22,%22#ffb14e%22,%22#fa8775%22,%22#ea5f94%22,%22#cd34b5%22,%22#9d02d7%22,%22#0000ff%22]&amp;backgroundColor=%22white%22&amp;fontColor=%22black%22&amp;mode=%22normal%22" width="100%" height="700px" style="border: 2px solid #ccc;">
+<iframe src="https://www.datawrapper.de/blog/gendercolor" width="100%" height="700px" style="border: 2px solid #ccc;">
 </iframe>
 <div class="footer">
-<p><a href="https://projects.susielu.com/viz-palette">Viz Palette</a></p>
+<p><a href="https://www.datawrapper.de/blog/gendercolor">Gender and Color</a></p>
 </div>
-</section></section>
-<section>
-<section id="styleguides" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Styleguides</h1>
-
 </section>
-<section id="section-27" class="slide level2 center">
+<section id="practical-criteria-1" class="slide level2">
+<h2>Practical criteria</h2>
+<ul>
+<li>Colors are hard to choose for non-experts; don’t reinvent the wheel</li>
+<li>Software defaults should be avoided</li>
+<li>Follow style guides when possible</li>
+</ul>
+</section>
+<section id="style-guides" class="slide level2 subsection-divider" data-background-color="#c1cdd2">
+<h2>Style guides</h2>
+</section>
+<section id="section-31" class="slide level2 center">
 <h2></h2>
 <iframe src="https://urbaninstitute.github.io/graphics-styleguide/" width="100%" height="700px" style="border: 2px solid #ccc;">
 </iframe>
 <div class="footer">
 <p><a href="https://urbaninstitute.github.io/graphics-styleguide/">Urban Institute Style Guide</a></p>
 </div>
+</section>
+<section id="tools" class="slide level2">
+<h2>Tools</h2>
+<p>For data visualization</p>
+<ul>
+<li><a href="https://colorbrewer2.org/">ColorBrewer 2.0</a></li>
+<li><a href="https://projects.susielu.com/viz-palette">Viz Palette</a></li>
+<li><a href="https://r-graph-gallery.com/color-palette-finder">R Color Palette Finder</a></li>
+</ul>
+<p>For design in general</p>
+<ul>
+<li><a href="https://coolors.co/">Coolors</a></li>
+<li><a href="https://huemint.com/">Huemint</a></li>
+</ul>
+</section>
+<section id="questions" class="slide level2 center">
+<h2>Questions?</h2>
 </section></section>
 <section>
-<section id="tools" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Tools</h1>
+<section id="your-turn" class="title-slide slide level1 center" data-background-color="#849ba5">
+<h1>Your turn</h1>
 
 </section>
-<section id="section-28" class="slide level2 center">
-<h2></h2>
-<iframe src="https://colorbrewer2.org/#type=sequential&amp;scheme=BuGn&amp;n=3" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://colorbrewer2.org/">ColorBrewer 2.0</a></p>
-</div>
-</section>
-<section id="section-29" class="slide level2 center">
-<h2></h2>
-<iframe src="https://projects.susielu.com/viz-palette" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://projects.susielu.com/viz-palette">Viz Palette Tool</a></p>
-</div>
-</section>
-<section id="section-30" class="slide level2 center">
-<h2></h2>
-<iframe src="https://r-graph-gallery.com/color-palette-finder?s=09" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://r-graph-gallery.com/color-palette-finder">R Color Palette Finder</a></p>
-</div>
-<!-- Tools for designers in general -->
-</section>
-<section id="section-31" class="slide level2 center">
-<h2></h2>
-<iframe src="https://coolors.co/" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://coolors.co/">Coolors</a></p>
-</div>
-</section>
-<section id="section-32" class="slide level2 center">
-<h2></h2>
-<iframe src="https://huemint.com/" width="100%" height="700px" style="border: 2px solid #ccc;">
-</iframe>
-<div class="footer">
-<p><a href="https://huemint.com/">Huemint</a></p>
-</div>
-</section></section>
-<section>
-<section id="key-message" class="title-slide slide level1 center" data-background-color="#849ba5">
-<h1>Key message</h1>
-
-</section>
-<section id="section-33" class="slide level2 center">
-<h2></h2>
-<div style="display: flex; align-items: center; justify-content: center; height: 100%;">
-<div class="img-shadow" style="background: white; padding: 100px; border-radius: 12px; font-size: 1.5em; max-width: 90%; text-align: center;">
+<section id="assignment-12" class="slide level2">
+<h2>Assignment 1/2</h2>
 <div class="fragment">
-<p>differences in meaning ⟺ visual differences</p>
+<p>Review your 4 images again.</p>
+<p>For each image, evaluate:</p>
+<ul>
+<li><strong>Structure</strong>: is the structure of the data reflected in the visual design?</li>
+<li><strong>Typography</strong>: are the typefaces appropriate?</li>
+<li><strong>Color</strong>: does the visualization make good use of color?</li>
+</ul>
 </div>
-<div class="fragment" style="margin-top: 50px;">
-<p>semantic similarity = visual similarity</p>
+<div class="fragment">
+<p>Post 1 PDF with 1 page per image on Moodle.</p>
 </div>
+</section>
+<section id="assignment-22-final-project-preparation" class="slide level2">
+<h2>Assignment 2/2: Final project preparation</h2>
+<div class="fragment">
+<p>Form groups of 3 people.</p>
 </div>
+<div class="fragment">
+<p>As a group, select one data visualization for your final project.</p>
+</div>
+<div class="fragment">
+<p>Post your group members and your chosen data visualization on Moodle.</p>
 </div>
 
 
