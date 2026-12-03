@@ -1,6 +1,6 @@
 ---
 title: ""
-author: "[Pedro Cardoso-Leite](pedro.cardosoleite@uni.lu)"
+author: "[Pedro Cardoso-Leite](mailto:pedro.cardosoleite@uni.lu)"
 format: 
   revealjs:
     theme: [default, ../../../assets/revealjs_themes/teaching.scss]
@@ -14,11 +14,8 @@ format:
       pointerSize: 24
     revealjs-plugins:
       - pointer
-editor: visual
+editor: source
 ---
-
-
-
 
 ##  {.blurred-bg data-background-image="images/mondrian.jpg" data-background-size="cover"}
 
@@ -26,7 +23,7 @@ editor: visual
 ::: {style="background-color: rgba(247, 243, 243, 0.88); color:  rgba(245, 42, 42, 0.88); padding: 30px 40px; display: inline-block; margin-bottom: 20px;"}
 <h2 style="margin: 0; color:  rgba(56, 55, 55, 0.88);">
 
-The Art of Data visualization
+The Art of Data Visualization
 
 </h2>
 :::
@@ -46,17 +43,13 @@ Pedro Cardoso-Leite
 :::
 :::::
 
-
-
 ::: {.footer style="color: white !important; text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);"}
 <a href="https://en.wikipedia.org/wiki/Piet_Mondrian" style="color: white !important; text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);">Piet Mondrian (1921) Tableau 1</a>
 :::
 
-
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Monsieur+La+Doulaise&family=Comic+Relief&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Monsieur+La+Doulaise&family=Comic+Relief&family=Inter:wght@400&display=swap" rel="stylesheet">
 
 <style>
 .img-shadow:hover {
@@ -64,14 +57,6 @@ Pedro Cardoso-Leite
   box-shadow: 0 8px 16px rgba(0,0,0,0.2) !important;
 }
 </style>
-
-
-
-
-
-
-
-
 
 ## {.center}
 
@@ -89,16 +74,7 @@ Key Design principles for data visualization
 - Color
 :::
 
-
-
-
-
-
-
-
-
-# Gestalt Theory
-
+# Gestalt Theory {background-color="#849ba5"}
 
 ## {.center}
 
@@ -122,8 +98,6 @@ we perceive "Gestalts":  the elements interact to form a perception.
 
 :::
 
-
-
 ## {.center}
 
 ![](images/gestalt_principles_base.png){.img-shadow width="500" style="display: block; margin: 0 auto; height: auto;"}
@@ -131,7 +105,6 @@ we perceive "Gestalts":  the elements interact to form a perception.
 ::: footer
 No structure
 :::
-
 
 ## {.center}
 
@@ -141,7 +114,6 @@ No structure
 Proximity
 :::
 
-
 ## {.center}
 
 ![](images/gestalt_principles_similarity.png){.img-shadow width="500" style="display: block; margin: 0 auto; height: auto;"}
@@ -149,7 +121,6 @@ Proximity
 ::: footer
 Similarity
 :::
-
 
 ##  {.center}
 
@@ -159,17 +130,13 @@ Similarity
 Enclosure
 :::
 
-
 ##  {.center}
 
 ![](images/gestalt_principles_connectedness.png){.img-shadow width="500" style="display: block; margin: 0 auto; height: auto;"}
 
-
 ::: footer
 Connection
 :::
-
-
 
 ## {.center}
 
@@ -220,10 +187,6 @@ Engineer
 
 :::
 
-
-
-
-
 ## {.center}
 
 ::: {style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;"}
@@ -259,12 +222,6 @@ Engineer
 :::
 
 :::
-
-
-
-
-
-
 
 ## {.center}
 
@@ -302,9 +259,6 @@ Engineer
 
 :::
 
-
-
-
 ## {.center}
 
 ::: {style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 40px;"}
@@ -341,11 +295,7 @@ Engineer
 
 :::
 
-
-
-
-
-# Data Viz example
+# Data Viz example {background-color="#849ba5"}
 
 ## {.center}
 
@@ -377,13 +327,7 @@ Engineer
 ![](images/co2_emissions_horizontal_v4.png){.img-shadow width="1000px" style="display: block; margin: 0 auto;"}
 :::
 
-
-
-
-
-
-# Typography
-
+# Typography {background-color="#849ba5"}
 
 ## {.center}
 
@@ -406,8 +350,6 @@ The arrangement of type involves selecting typefaces, point sizes, line lengths,
 :::
 
 :::
-
-
 
 ## {.center}
 
@@ -487,34 +429,24 @@ Climate change is real.
 
 :::
 
-
-
-
 ## {.center}
 
 ::: {style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; padding: 40px; max-width: 1200px; margin: 0 auto;"}
-
 
 ::: {.img-shadow style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;"}
 <p style="font-family: 'Libre Baskerville', serif; font-size: 2em; margin: 20px 0;">Serif</p>
 <p style="font-size: 0.9em; color: #666; margin: 10px 0;">Libre Baskerville</p>
 :::
 
-
-
-
 ::: {.img-shadow style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;"}
 <p style="font-family: 'Inter', sans-serif; font-size: 2em; margin: 20px 0;">Sans Serif</p>
 <p style="font-size: 0.9em; color: #666; margin: 10px 0;">Inter</p>
 :::
 
-
-
 ::: {.img-shadow style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;"}
 <p style="font-family: 'Monsieur La Doulaise', cursive; font-size: 2em; margin: 20px 0;">Display</p>
 <p style="font-size: 0.9em; color: #666; margin: 10px 0;">Monsieur La Doulaise</p>
 :::
-
 
 ::: {.img-shadow style="background: white; padding: 50px; border-radius: 8px; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center;"}
 <p style="font-family: 'Courier New', monospace; font-size: 2em; margin: 20px 0;">Monospace</p>
@@ -522,9 +454,6 @@ Climate change is real.
 :::
 
 :::
-
-
-
 
 ## 
 
@@ -544,7 +473,6 @@ Climate change is real.
 <p style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 1em; margin: 10px 0;">Roboto Regular</p>
 <p style="font-size: 0.8em; color: #666;">Weight: 400</p>
 :::
-
 
 ::: {.img-shadow style="background: white; padding: 40px; border-radius: 8px; text-align: center;"}
 <p style="font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 1em; margin: 10px 0;">Roboto Bold</p>
@@ -578,8 +506,6 @@ Climate change is real.
 
 :::
 
-
-
 ## {.center}
 
 ::: {style="display: flex; justify-content: center; align-items: center; width: 100%;"}
@@ -590,26 +516,14 @@ Climate change is real.
 [fonts.google.com](https://fonts.google.com/)
 :::
 
-
-
-
-
-
-
-
-# Color
-
+# Color {background-color="#849ba5"}
 
 ## Color Theory
 
 - [Color Space](https://en.wikipedia.org/wiki/Color_space)
 - [Color Theory](https://www.interaction-design.org/literature/topics/color-theory)
-- [UI Color Palette](https://www.interaction-design.org/literature/article/ui-color-palette?r=pedro-cardoso-leite)
+- [UI Color Palette](https://www.interaction-design.org/literature/article/ui-color-palette)
 - [Understand Color Symbolism](https://www.interaction-design.org/literature/article/understand-color-symbolism)
-
-
-
-
 
 ## {.center}
 
@@ -619,18 +533,11 @@ Climate change is real.
 [Gender and Color](https://www.datawrapper.de/blog/gendercolor)
 :::
 
-
-
-# Color palettes<br>for data visualization
-
+# Color palettes<br>for data visualization {background-color="#849ba5"}
 
 ## {.center}
 
 ![](images/palette_types.png){.img-shadow width="700px" style="display: block; margin: 0 auto;"}
-
-
-
-
 
 ## {.center}
 
@@ -648,8 +555,6 @@ Climate change is real.
 [Color Contrast Check](https://www.datawrapper.de/blog/color-contrast-check-data-vis-wcag-apca)
 :::
 
-
-
 ## {.center}
 
 <iframe src="https://projects.susielu.com/viz-palette?colors=[%22#ffd700%22,%22#ffb14e%22,%22#fa8775%22,%22#ea5f94%22,%22#cd34b5%22,%22#9d02d7%22,%22#0000ff%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22" width="100%" height="700px" style="border: 2px solid #ccc;"></iframe>
@@ -658,9 +563,7 @@ Climate change is real.
 [Viz Palette](https://projects.susielu.com/viz-palette)
 :::
 
-
-
-# Styleguides
+# Styleguides {background-color="#849ba5"}
 
 ## {.center}
 
@@ -670,14 +573,7 @@ Climate change is real.
 [Urban Institute Style Guide](https://urbaninstitute.github.io/graphics-styleguide/)
 :::
 
-
-
-
-
-
-# Tools
-
-
+# Tools {background-color="#849ba5"}
 
 ## {.center}
 
@@ -687,8 +583,6 @@ Climate change is real.
 [ColorBrewer 2.0](https://colorbrewer2.org/)
 :::
 
-
-
 ## {.center}
 
 <iframe src="https://projects.susielu.com/viz-palette" width="100%" height="700px" style="border: 2px solid #ccc;"></iframe>
@@ -697,8 +591,6 @@ Climate change is real.
 [Viz Palette Tool](https://projects.susielu.com/viz-palette)
 :::
 
-
-
 ## {.center}
 
 <iframe src="https://r-graph-gallery.com/color-palette-finder?s=09" width="100%" height="700px" style="border: 2px solid #ccc;"></iframe>
@@ -706,8 +598,6 @@ Climate change is real.
 ::: footer
 [R Color Palette Finder](https://r-graph-gallery.com/color-palette-finder)
 :::
-
-
 
 <!-- Tools for designers in general -->
 
@@ -727,11 +617,7 @@ Climate change is real.
 [Huemint](https://huemint.com/)
 :::
 
-
-
-
-
-# Key message
+# Key message {background-color="#849ba5"}
 
 ## {.center}
 
@@ -746,10 +632,3 @@ semantic similarity = visual similarity
 :::
 :::
 :::
-
-
-
-# 
-
-
-

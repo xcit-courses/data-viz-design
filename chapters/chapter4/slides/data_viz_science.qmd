@@ -98,40 +98,27 @@ Pedro Cardoso-Leite
 [Felleman and Van Essen (1991)](https://www.cns.nyu.edu/~tony/vns/readings/felleman-vanessen-1991.pdf)
 :::
 
+##  {.center}
 
-
-
-## {.center}
-
-::: {style="margin: 0 auto; width: 85%;"}
-::: columns
+:::::: {style="margin: 0 auto; width: 85%;"}
+::::: columns
 ::: {.column width="38%"}
 ![](images/retina_photo.jpg){.img-shadow width="100%" style="height: 400px; object-fit: contain;"}
 
 ![](images/RetinalReceptorDensity-2D.png){.img-shadow width="100%" style="margin-top: 20px;"}
 :::
+
 ::: {.column width="62%"}
 ![](images/Density-distribution-of-retinal-rods-and-cones-A-retinal-image-is-shown-above-the_W640.jpg){.img-shadow width="100%" style="height: 400px; object-fit: contain;"}
 :::
-:::
-:::
-
+:::::
+::::::
 
 ::: footer
 [Photo, 1D diagram](https://www.researchgate.net/publication/303550015_Laser_pointers_and_eye_injuries_An_analysis_of_reported_cases/figures?lo=1)
 
 [2D diagram](https://openbooks.lib.msu.edu/introneuroscience1/chapter/vision-the-retina/)
-
 :::
-
-
-
-
-
-
-
-
-
 
 ## 
 
@@ -169,10 +156,7 @@ The Unexpected Visitor. <br> [Oil on canvas painting by Ilya Repin, 1884–88.]{
 ::::
 ::::::
 
-
-
 ## 
-
 
 ![](images/eyemvt_of_dataviz.png){.img-shadow fig-align="center" width="90%"}
 
@@ -180,85 +164,61 @@ The Unexpected Visitor. <br> [Oil on canvas painting by Ilya Repin, 1884–88.]{
 [Shi et al. (2025)](https://dl.acm.org/doi/pdf/10.1145/3706598.3713128)
 :::
 
-
-
-
-
 # Modules and Automatic processing
 
-
-
-## {.center}
+##  {.center}
 
 ::: {style="display: flex; justify-content: center; align-items: center;"}
-<img src="images/Thatcher_modified.jpg" class="img-shadow thatcher-flip" style="width: 100%; transform: rotate(180deg); transition: transform 0.8s ease; cursor: pointer;" onclick="this.style.transform = this.style.transform === 'rotate(180deg)' ? 'rotate(0deg)' : 'rotate(180deg)';" />
+<img src="images/Thatcher_modified.jpg" class="img-shadow thatcher-flip" style="width: 100%; transform: rotate(180deg); transition: transform 0.8s ease; cursor: pointer;" onclick="this.style.transform = this.style.transform === &apos;rotate(180deg)&apos; ? &apos;rotate(0deg)&apos; : &apos;rotate(180deg)&apos;;"/>
 :::
 
 ::: footer
 [Wikipedia](https://en.wikipedia.org/wiki/Thatcher_effect)
 :::
 
-
-
-
-
 ## seeing stuff that isn't there
 
-<iframe src="https://en.wikipedia.org/wiki/Pareidolia" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://en.wikipedia.org/wiki/Pareidolia" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Pareidolia - Wikipedia](https://en.wikipedia.org/wiki/Pareidolia)
 :::
 
-
-
-
-
 ## Kanizsa illusion
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/2ODdj9fhCMI" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/2ODdj9fhCMI" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Kanizsa Illusion - YouTube](https://www.youtube.com/watch?v=2ODdj9fhCMI)
 :::
 
-
-
-
-
-
 ## Automatic Reading
-
 
 <!--basic https://www.youtube.com/watch?v=E92GSwr46DY-->
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/UAKAlP1B5WY" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/UAKAlP1B5WY" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
 
-
-
+</iframe>
 
 ::: footer
 [The Stroop effect](https://en.wikipedia.org/wiki/Stroop_effect)
 :::
 
-
-
 ## Color perception
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/l8_fZPHasdo" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/l8_fZPHasdo" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Color Perception - YouTube](https://www.youtube.com/watch?v=l8_fZPHasdo)
 :::
 
-
-
-
 # Visual illusions {background-color="#849ba5"}
-
-
-
-
 
 ## 
 
@@ -270,146 +230,123 @@ The Unexpected Visitor. <br> [Oil on canvas painting by Ilya Repin, 1884–88.]{
 [Optical illusions--Michael Bach](https://michaelbach.de/ot/)
 :::
 
-
-
-
-
-
-
 <!-- Percieved size -->
-
-
 
 ## 
 
-<iframe src="https://michaelbach.de/ot/cog-Ebbinghaus/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/cog-Ebbinghaus/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Ebbinghaus Illusion - Michael Bach](https://michaelbach.de/ot/cog-Ebbinghaus/index.html)
 :::
 
-
-
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/sze-shepardTerrors/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/sze-shepardTerrors/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Shepard's Terror - Michael Bach](https://michaelbach.de/ot/sze-shepardTerrors/index.html)
 :::
 
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/sze-ShepardTables/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/sze-ShepardTables/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Shepard Tables - Michael Bach](https://michaelbach.de/ot/sze-ShepardTables/index.html)
 :::
 
-
-
-
-
 ## 
 
-<iframe src="https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Müller-Lyer illusion - Wikipedia](https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion)
 :::
 
+## 
 
+<iframe src="https://michaelbach.de/ot/sze-tIllusion/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
 
-
-##
-
-
-<iframe src="https://michaelbach.de/ot/sze-tIllusion/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
-
-
+</iframe>
 
 ::: footer
 [T-illusion - Michael Bach](https://michaelbach.de/ot/sze-tIllusion/index.html)
 :::
 
-
-
-
 <!-- "Color" effects -->
 
 ## 
 
-<iframe src="https://michaelbach.de/ot/lum-inducedBrightness/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/lum-inducedBrightness/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Induced Brightness - Michael Bach](https://michaelbach.de/ot/lum-inducedBrightness/index.html)
 :::
 
-
-
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/col-neon/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/col-neon/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Neon Color Spreading - Michael Bach](https://michaelbach.de/ot/col-neon/index.html)
 :::
 
-
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/col-watercolor/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/col-watercolor/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Watercolor Illusion - Michael Bach](https://michaelbach.de/ot/col-watercolor/index.html)
 :::
 
-
-
-
-
-
 <!-- 3D perception related effects -->
-
 
 ## 
 
-<iframe src="https://michaelbach.de/ot/lum-adelsonCheckShadow/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/lum-adelsonCheckShadow/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Adelson's Checkershadow Illusion - Michael Bach](https://michaelbach.de/ot/lum-adelsonCheckShadow/index.html)
 :::
 
-
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/lum-shapeFromShading/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/lum-shapeFromShading/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Shape from Shading - Michael Bach](https://michaelbach.de/ot/lum-shapeFromShading/index.html)
 :::
 
-
-
-
 ## 
 
-<iframe src="https://michaelbach.de/ot/sze-Necker/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/sze-Necker/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Necker Cube - Michael Bach](https://michaelbach.de/ot/sze-Necker/index.html)
 :::
 
-
-
-
-
-
+```{=html}
 <!-- Grouping 
 
 ## Dalmatian illusion
@@ -423,113 +360,81 @@ Prior knowledge affects grouping
 :::
 
 -->
-
-
-
-
-
-
+```
 
 ## 
 
-<iframe src="https://michaelbach.de/ot/col-isoluNuBleu/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://michaelbach.de/ot/col-isoluNuBleu/index.html" width="100%" height="900px" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [Gestalt in Isoluminance - Michael Bach](https://michaelbach.de/ot/col-isoluNuBleu/index.html)
 :::
 
-
-
-
-
-
-
-
-
-
 # Attention
-
-
 
 ## 
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/vJG698U2Mvo" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/vJG698U2Mvo" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [YouTube](https://www.youtube.com/watch?v=vJG698U2Mvo)
 :::
 
-
 ## 
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/GOF-saZ1XSQ" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/GOF-saZ1XSQ" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [YouTube](https://www.youtube.com/watch?v=GOF-saZ1XSQ)
 :::
 
-
-
 ## 
 
-<iframe width="100%" height="900px" src="https://www.youtube.com/embed/Yt3GVbH_uuE" style="border: 2px solid #ccc;" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="900px" src="https://www.youtube.com/embed/Yt3GVbH_uuE" style="border: 2px solid #ccc;" allowfullscreen loading="lazy">
+
+</iframe>
 
 ::: footer
 [YouTube](https://www.youtube.com/watch?v=Yt3GVbH_uuE)
 :::
 
-
-
-
-
-
-
-
 # How do humans perceive graphs? {background-color="#849ba5"}
-
-
-
 
 ## Neural recycling
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
-<div style="width: 30%;">
-<img src="images/fellman_visual_areas.jpg" style="height: 700px; object-fit: contain; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" />
+::::: {style="display: flex; gap: 20px; align-items: flex-start;"}
+::: {style="width: 30%;"}
+<img src="images/fellman_visual_areas.jpg" style="height: 700px; object-fit: contain; box-shadow: 0 10px 30px rgba(0,0,0,0.3);"/>
+:::
 
-
-
-</div>
-
-<div style="width: 70%;">
-<img src="images/cpu_gpu.png" class="fragment fade-in" data-fragment-index="1" style="height: 700px; object-fit: contain; box-shadow: 0 10px 30px rgba(0,0,0,0.3); background: transparent !important;" />
-</div>
-</div>
-
+::: {style="width: 70%;"}
+<img src="images/cpu_gpu.png" class="fragment fade-in" data-fragment-index="1" style="height: 700px; object-fit: contain; box-shadow: 0 10px 30px rgba(0,0,0,0.3); background: transparent !important;"/>
+:::
+:::::
 
 ::: footer
 [Course by Stanislas Dehaene (Collège de France)](https://www.college-de-france.fr/fr/agenda/cours/la-perception-des-graphiques-un-nouvel-exemple-de-recyclage-neuronal)
-
 :::
 
+##  {.center}
 
-
-
-## {.center}
-
-<img src="images/anscombes_quartet.jpg" class="img-shadow" style="max-width: 1000px; height: auto; display: block; margin: auto;">
+<img src="images/anscombes_quartet.jpg" class="img-shadow" style="max-width: 1000px; height: auto; display: block; margin: auto;"/>
 
 ::: footer
-
 https://journals.sagepub.com/doi/10.1177/15291006211051956
-
 :::
-
-
 
 ## Mapping of data to visual attributes
 
-<iframe src="https://www.lucypark.kr/courses/2015-dm/visualization.html" width="100%" height="700px" style="border: 2px solid black;"></iframe>
+<iframe src="https://www.lucypark.kr/courses/2015-dm/visualization.html" width="100%" height="700px" style="border: 2px solid black;">
 
+</iframe>
 
 ## How do you decide<br>which visual attributes<br>to map to your data? {.center}
 
@@ -539,16 +444,13 @@ https://journals.sagepub.com/doi/10.1177/15291006211051956
 
 ![](images/comparison_discs.png){.img-shadow fig-align="center" width="70%"}
 
-
 ## 2 {.center}
 
 ![](images/comparison_squares.png){.img-shadow fig-align="center" width="70%"}
 
-
 ## 3 {.center}
 
 ![](images/comparison_bars.png){.img-shadow fig-align="center" width="70%"}
-
 
 ## 4 {.center}
 
@@ -558,46 +460,33 @@ https://journals.sagepub.com/doi/10.1177/15291006211051956
 
 ![](images/comparison_spheres.png){.img-shadow fig-align="center" width="70%"}
 
-
 ## 6 {.center}
 
 ![](images/colormap_diverging.png){.img-shadow fig-align="center" width="70%"}
-
 
 ## 7 {.center}
 
 ![](images/stripe_a.png){.img-shadow fig-align="center" width="70%"}
 
-
 ## 8 {.center}
 
 ![](images/stripe_b.png){.img-shadow fig-align="center" width="70%"}
-
 
 ## 9 {.center}
 
 ![](images/stripe_c.png){.img-shadow fig-align="center" width="70%"}
 
-
 ## 10 {.center}
 
 ![](images/stripe_d.png){.img-shadow fig-align="center" width="70%"}
 
-
-
 ## Solutions {.center}
 
-
-::: {.fragment}
+::: fragment
 ![](images/colormap_functions.png){.img-shadow fig-align="center" width="70%"}
 :::
 
-
-
-
-
 # Vision psychophysics
-
 
 ## Stevens' Power law {.center}
 
@@ -605,44 +494,29 @@ https://journals.sagepub.com/doi/10.1177/15291006211051956
 
 ::: footer
 https://graphworkflow.com/decoding/perceived-magnitude/
-
 :::
 
+## 
 
-##
+<iframe src="https://en.wikipedia.org/wiki/Stevens%27s_power_law" width="100%" height="900px" style="border: 2px solid black;">
 
-<iframe src="https://en.wikipedia.org/wiki/Stevens%27s_power_law" width="100%" height="900px" style="border: 2px solid black;"></iframe>
+</iframe>
 
-
-
-
-## {.center}
+##  {.center}
 
 ![](images/misuse_of_color.png){.img-shadow fig-align="center" width="60%"}
-
-
-
 
 ::: footer
 [Crameri et al. (2020)](https://doi.org/10.1038/s41467-020-19160-7)
 :::
 
-
-
-
-
 # Studies on Graph perception
 
-## {.center}
+##  {.center}
 
 - [Cleveland & McGill (1984)](https://www.statsclass.org/dsci310/Notes/Cleveland_McGill_EPT.pdf)
 - [Franconeri, S. L., Padilla, L. M., Shah, P., Zacks, J. M., & Hullman, J. (2021). The Science of Visual Data Communication: What Works. Psychological Science in the Public Interest, 22(3), 110-161.](https://journals.sagepub.com/doi/10.1177/15291006211051956)
 - [Course by Stanislas Dehaene (Collège de France)](https://www.college-de-france.fr/fr/agenda/cours/la-perception-des-graphiques-un-nouvel-exemple-de-recyclage-neuronal)
-
-
-
-
-
 
 ::: notes
 https://priceonomics.com/how-william-cleveland-turned-data-visualization/
@@ -651,14 +525,10 @@ http://vis.stanford.edu/papers/crowdsourcing-graphical-perception
 
 https://idl.uw.edu/
 
-
-
-Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design
-http://vis.stanford.edu/files/2010-MTurk-CHI.pdf
+Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design http://vis.stanford.edu/files/2010-MTurk-CHI.pdf
 :::
 
-
-## {.center}
+##  {.center}
 
 ![](images/franconeri_table_graphs.jpg){.img-shadow fig-align="center" width="60%"}
 
@@ -666,54 +536,43 @@ http://vis.stanford.edu/files/2010-MTurk-CHI.pdf
 https://journals.sagepub.com/doi/10.1177/15291006211051956
 :::
 
-
-
 ## Text perception
 
-::: columns
-
+::::: columns
 ::: {.column width="50%"}
 ![](images/reading_img_1.jpg){.img-shadow width="100%"}
 :::
 
-::: {.column width="40%" .fragment}
+::: {.column .fragment width="40%"}
 ![](images/reading_img_2.jpg){.img-shadow width="100%"}
 :::
-:::
+:::::
 
 ::: footer
 [Cohen et al. (2008)](https://www.sciencedirect.com/science/article/pii/S1053811907010762)
 :::
 
-
-
-
-## {.center}
+##  {.center}
 
 ::: {style="text-align: center;"}
-<img src="images/co2_emissions_vertical.png" class="img-shadow" style="width: 1100px;" />
+<img src="images/co2_emissions_vertical.png" class="img-shadow" style="width: 1100px;"/>
 :::
 
-
-
-## {.center}
+##  {.center}
 
 ![](images/co2_emissions_horizontal.png){.img-shadow fig-align="center" width="60%"}
 
-
-
 # Exercises
-
 
 ## 
 
-<iframe src="https://www.gapminder.org/tools/?from=world#$chart-type=bubbles&url=v2" width="100%" height="900px" style="border: 2px solid black;"></iframe>
+<iframe src="https://www.gapminder.org/tools/?from=world#$chart-type=bubbles&amp;url=v2" width="100%" height="900px" style="border: 2px solid black;">
+
+</iframe>
 
 ::: footer
 <https://www.gapminder.org>
 :::
-
-
 
 ##  {.center}
 
@@ -725,27 +584,22 @@ https://journals.sagepub.com/doi/10.1177/15291006211051956
 [Remixing Rosling - Truth & Beauty](https://truth-and-beauty.net/projects/remixing-rosling)
 :::
 
-
-
 ## Assignment
 
-
-::: {.fragment}
+::: fragment
 Review your 4 images again.
 
 For each image:
 
 - identify the mapping of data to visual attributes
 - describe what you think about those choices
-
 :::
 
-::: {.fragment}
-
+::: fragment
 Post 1 pdf with 1 page per image on Moodle.
 :::
 
-
+```{=html}
 <!--
 ## Symmetry perception
 
@@ -786,3 +640,4 @@ https://www.slideserve.com/calantha/visual-perception
 https://www.slideserve.com/dieter/visual-perception
 
 -->
+```

@@ -27,7 +27,7 @@ Explores the importance of data visualization through concrete examples. Emphasi
 
 **Activity**: Students identify and analyze 2 good and 2 bad visualization examples from their field.
 
-### 2. What Makes a Visualization Good?
+### 2. How to Assess Data Visualizations
 
 Introduces ten key principles for evaluating data visualization quality. Students learn to systematically assess and critique graphs based on clarity, accuracy, design, and communication effectiveness.
 
@@ -50,15 +50,7 @@ Examines experimental psychology findings on how humans perceive visual informat
 **Activity**: Students re-evaluate the 2 good and 2 bad visualization examples they identified in the first session.
 
 
-### 5. Introduction to Figma (with Sophie Doublet)
-
-Hands-on introduction to Figma, a collaborative design tool for prototyping data visualizations. Students learn to draft, iterate, and refine visualization designs before implementation.
-
-
-**Activity**: Students create a data visualization using Figma, ideally using as a starting point one of the figures identified earlier.
-
-
-### 6. The Art of Data Visualization
+### 5. The Art of Data Visualization
 
 Explores aesthetic and perceptual design principles that enhance visualization effectiveness:
 
@@ -72,6 +64,14 @@ Explores aesthetic and perceptual design principles that enhance visualization e
 **Activity**: Students form groups and select a common data visualization project.
 
 
+
+
+### 6. Introduction to Figma (with Sophie Doublet)
+
+Hands-on introduction to Figma, a collaborative design tool for prototyping data visualizations. Students learn to draft, iterate, and refine visualization designs before implementation.
+
+
+**Activity**: Students create a data visualization using Figma, ideally using as a starting point one of the figures identified earlier.
 
 
 ### 7. Student Projects
